@@ -1,0 +1,38 @@
+body {
+    background-color: #1a1a2e;
+    color: #e94560;
+    font-family: Arial, sans-serif;
+}
+
+.todo-container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    background-color: #162447;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+input {
+    padding: 10px;
+    margin: 10px 0;
+    width: calc(50% - 22px);
+}
+
+button {
+    padding: 10px;
+    margin: 10px 5px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #e94560;
+}
